@@ -34,6 +34,7 @@
 - [HTML Entity 與 Emoji 的差異](Html_Entity_And_Emoji.md)
 - [Ubuntu 24.04 WSL Tar 下載與 CLI 環境安裝](Ubuntu-24-WSL-Tar-Download.md)
 - [Mac mini 與 WSL：Copilot CLI 可用、Codex CLI 連線失敗的排查紀錄](mac-mini-wsl-copilot-cli-works-codex-cli-connection-fails.md)
+- [Windows AI CLI 操作 WSL 與 Fortinet 憑證連線問題](wsl-codex-cli-fortinet-ssl-fix.md)
 - [nvm 可以設定 node 的儲存位置嗎](nvm-可以設定-node-的儲存位置嗎_20261027-0857.md)
 - [Node.js 資安漏洞盤點](Node.js-資安漏洞盤點_20261027-0857.md)
 
@@ -57,6 +58,7 @@
 ### 網管與實驗環境
 
 - [可以用 GNS3 搭配 AI Agent CLI 學習網管嗎](可以用-gns3-搭配-ai-agent-cli-學習網管嗎.md)
+- [MariaDB 雙連接埠內網測試環境建置與排錯紀錄](MariaDB_Dual_Port內網測試環境建置紀錄.md)
 
 ### 音樂與格式處理
 
