@@ -64,6 +64,7 @@
 
 - [midi keyboard use sf2](midi-keyboard-use-sf2.md)
 - [流行歌曲 sound font 推薦](流行歌曲-sound-font-推薦.md)
+- [自製簡譜卡拉 OK 與自動編曲系統架構筆記](自製簡譜卡拉OK與自動編曲系統架構筆記.md)
 
 ### 水電與電學
 
