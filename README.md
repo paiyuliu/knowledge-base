@@ -20,6 +20,7 @@
 - [思考框架與 AI Skill](思考框架%20SKILL.md)
 - [LoRA、RAG 與 Fine-tuning 的差異](lora-vs-rag.md)
 - [Spec Kit、OpenSpec、Kiro 與 BMAD 的 SDD 階段比較](SPEC_KIT.md)
+- [AI Agent 輔助數學自學執行指南](AI_Agent輔助數學自學執行指南.md)
 
 ### 開發工具與系統設定
 
