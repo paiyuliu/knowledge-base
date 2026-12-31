@@ -8,6 +8,7 @@
 
 ### AI / Agent / Ollama
 
+- [AI 協作簡報工作流：HTML 播放、匯出 PDF 與轉可編輯 PPTX](AI協作簡報工作流：HTML匯出PDF與PPTX.md)
 - [AI Agent：Harness Engineering 與 Loop Engineering 的差異](AI-AGENT-HARNESS-LOOP-ENGINEERING-DIFF.md)
 - [OLLAMA_AD_RAG_KM](OLLAMA_AD_RAG_KM.md)
 - [ollama 可用模型整理](ollama_可用模型整理.md)
